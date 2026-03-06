@@ -16,12 +16,12 @@ app.use(
       "http://localhost:5500",
       /\.netlify\.app$/,
       /\.netlify\.live$/,
+      /\.vercel\.app$/, // ✅ allow all vercel deployments
     ],
     methods: ["GET", "POST", "DELETE", "OPTIONS"],
     allowedHeaders: ["Content-Type"],
   }),
 );
-
 app.use(express.json({ limit: "5mb" }));
 
 /* =========================
