@@ -294,31 +294,10 @@ Edit CSS variables at the top of `index.html`:
 
 ---
 
-## 📸 Screenshots
+## 📫 Contact / Support
 
-|               Landing Page               |                 Quiz Flow                  |          Book View           |
-| :--------------------------------------: | :----------------------------------------: | :--------------------------: |
-|                    💕                    |                     ✏️                     |              📖              |
-| _Beautiful landing with animated hearts_ | _Step-by-step questions with progress bar_ | _Flip-book with all entries_ |
-
----
-
-## 🤝 Contributing
-
-Contributions, issues and feature requests are welcome! 💗
-
-1. Fork the repository
-2. Create your feature branch: `git checkout -b feature/my-feature`
-3. Commit your changes: `git commit -m 'Add my feature'`
-4. Push to the branch: `git push origin feature/my-feature`
-5. Open a Pull Request
-
----
-
-## 📫 Contact & Support
-
-- 🐛 **Issues / Feature Requests:** [Open an issue](https://github.com/your-username/sweet-memories-slam-book/issues)
-- 📧 **Email:** yegi.2992@gmail.com
+- For questions, suggestions, or support, please open an issue on the [GitHub repository](https://github.com/Tarun-Chowdary/slam-book-website/issues).
+- You can also reach out via email: yegi.2992@gmail.com
 - 🌐 **Live Site:** [slam-book-website.vercel.app](https://slam-book-website.vercel.app/)
 
 ---
