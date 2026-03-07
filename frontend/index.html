@@ -478,8 +478,8 @@ const API_BASE  = 'https://slam-book-api.onrender.com/api'; // 🔧 Replace with
 
 /* ============ QUESTIONS ============ */
 const questions = [
-  { id:'firstName',    emoji:'👋', text:"What's your first name, bestie?",                     type:'text',      ph:'Your first name...',                         req:true  },
-  { id:'lastName',     emoji:'✨', text:'And your last name?',                                   type:'text',      ph:'Your last name...',                          req:true  },
+  { id:'firstName',    emoji:'👋', text:"What's your Name, bestie?",                     type:'text',      ph:'Your first name...',                         req:true  },
+  { id:'MobileNo',     emoji:'✨', text:'And your Mobile No?',                                   type:'text',      ph:'Your Mobile No...',                          req:true  },
   { id:'nickname',     emoji:'💫', text:'What do your friends call you?',                        type:'text',      ph:'Your cute nickname...'                                 },
   { id:'callMeAs',     emoji:'🌸', text:'What do YOU like to call me as? 💕',                    type:'text',      ph:'A nickname for me...'                                  },
   { id:'birthDate',    emoji:'🎂', text:'When were you born, love?',                             type:'date',                                                       req:true  },
@@ -716,9 +716,10 @@ function makeSpread(e,idx){
     <div class="book-page-l" style="padding:4% 5%;position:relative;">
       <div class="page-ruling"></div><div class="page-margin"></div>
       <div class="page-content">
-        <div class="entry-author">${e.firstName||''} ${e.lastName||''}</div>
+        <div class="entry-author">${e.firstName||''}</div>
         <div class="entry-meta">${date}</div>
         <div class="heart-sep">♥ ♥ ♥</div>
+         ${bf('Mobile No',e.MobileNo)}
         ${bf('Calls me',e.callMeAs)}
         ${bf('Nickname',e.nickname)}
         ${bf('Birthday',e.birthDate)}
