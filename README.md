@@ -11,8 +11,6 @@
 
 ---
 
-<img src="https://i.imgur.com/placeholder.png" alt="Sweet Memories Slam Book Preview" width="700"/>
-
 _♥ ♥ ♥ Every page holds a piece of my heart ♥ ♥ ♥_
 
 </div>
