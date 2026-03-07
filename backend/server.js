@@ -51,7 +51,7 @@ mongoose
 ========================= */
 const slambookSchema = new mongoose.Schema({
   firstName: { type: String, required: true },
-  lastName: { type: String, required: true },
+  MobileNo: { type: String, required: true },
   nickname: String,
   callMeAs: String,
   birthDate: String,
